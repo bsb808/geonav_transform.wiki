@@ -16,9 +16,9 @@ The code (C++, Python and MATLAB) for both options is in the geonav_transform RO
 * The Python modules are installed in the Python environment as part of the ROS package (http://wiki.ros.org/rospy_tutorials/Tutorials/Makefile).  The interface for both is documented on the ROS wiki, API section: http://docs.ros.org/indigo/api/geonav_transform/html/py-modindex.html
 * The MATLAB toolboxes for geonav and alvinxy are in the matlab folder of the package: https://github.com/bsb808/geonav_transform/tree/master/matlab
 
-##$ Geonav 
+### Geonav 
 
-The geonav local coordinates are based on UTM coordinates.  The local origin location is specified as a latitude and longitude.  To convert a second latitude and longitude location to the a local position, relative to the origin, both coordinates are transformed to a UTM.  The difference between the UTM Eastings is the local X location.  The difference between the UTM Nothings is the local Y location. 
+The _geonav_ local coordinates are based on UTM coordinates.  The local origin location is specified as a latitude and longitude.  To convert a second latitude and longitude location to the a local position, relative to the origin, both coordinates are transformed to a UTM.  The difference between the UTM Eastings is the local X location.  The difference between the UTM Nothings is the local Y location. 
 
 ### AlvinXY
 
