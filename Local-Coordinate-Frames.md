@@ -3,7 +3,6 @@
 A common tool in robot navigation and control is a local coordinate frame and a set of utilities for converting from geographic coordinates (a geodetic system) to a local, Cartesian coordinate frame.  As an example, consider the image below form the [North east down Wikipedia page](https://en.wikipedia.org/wiki/North_east_down).
 
 ![ECEF_ENU_Longitude_Latitude_relationships](https://github.com/bsb808/geonav_transform/assets/8921143/1e4469f2-e643-4e64-bd68-fc1ac24f14f6)
-EF_ENU_Longitude_Latitude_relationships.png)
 
 In this case the North east down (NED) coordinate frame is represented by the green rectangle.  The location of this rectangle is specified as an latitude and longitude point (phi and lambda), the local origin.  Now we can produce a one-to-one mapping between the NED frame and the latitude, longitude, altitude frame.  Navigation and control within this local frame is much simpler, because we are using a rectilinear coordinate frame in meters, rather than decimal degrees.
 
