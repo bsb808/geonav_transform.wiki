@@ -12,9 +12,9 @@ There are a number of conventions for local coordinate frames, depending on the 
 
 The code (C++, Python and MATLAB) for both options is in the geonav_transform ROS package ([http://wiki.ros.org/geonav_transform)](http://wiki.ros.org/geonav_transform)
 
-The C++ inline functions for UTM conversions are in the include/geonav_transform/navsat_conversions.h header file.
-The Python modules are installed in the Python environment as part of the ROS package (http://wiki.ros.org/rospy_tutorials/Tutorials/Makefile).  The interface for both is documented on the ROS wiki, API section: http://docs.ros.org/indigo/api/geonav_transform/html/py-modindex.html
-The MATLAB toolboxes for geonav and alvinxy are in the matlab folder of the package.  See the matlab/matlab_ex.m script.
+* The C++ inline functions for UTM conversions are in the include/geonav_transform/navsat_conversions.h header file.
+* The Python modules are installed in the Python environment as part of the ROS package (http://wiki.ros.org/rospy_tutorials/Tutorials/Makefile).  The interface for both is documented on the ROS wiki, API section: http://docs.ros.org/indigo/api/geonav_transform/html/py-modindex.html
+* The MATLAB toolboxes for geonav and alvinxy are in the matlab folder of the package: https://github.com/bsb808/geonav_transform/tree/master/matlab
 
 ##$ Geonav 
 
